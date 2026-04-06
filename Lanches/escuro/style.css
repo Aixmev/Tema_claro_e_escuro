@@ -1,0 +1,21 @@
+body{
+    background-color: darkslategray;
+}
+body *{
+    color: aliceblue;
+}
+span{
+    color: black;
+}
+header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+button{
+    height: 20px;
+    
+}
+h1{
+    margin: 0;
+}
